@@ -119,7 +119,7 @@ export function UploadPage() {
 
         {/* Right - Sample Cases */}
         <div className="w-full lg:w-[40%]">
-          <h2 className="font-semibold text-navy-800 text-base mb-4">Or load a sample case</h2>
+          <h2 className="font-semibold text-navy-800 text-base mb-4">Pending Cases</h2>
           
           <div className="flex flex-col gap-3">
             {mockCases.map((c) => {
